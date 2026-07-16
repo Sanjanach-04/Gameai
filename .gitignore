@@ -1,0 +1,66 @@
+# ── Node / Next.js ────────────────────────────────────────────────────────────
+node_modules/
+.pnp/
+.pnp.js
+.next/
+out/
+build/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+*.so
+
+# ── Environment / Secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+
+# ── Database ──────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Media / Generated files ───────────────────────────────────────────────────
+backend/bug_screenshots/
+backend/recordings/
+backend/uploads/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.webp
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+.docker/
